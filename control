@@ -1,1 +1,9 @@
-
+Package: com.my.gravityicons
+Name: GravityIcons
+Version: 0.1.0
+Architecture: iphoneos-arm64
+Description: Shake your iPhone to make home screen icons fall with gravity!
+Maintainer: User
+Author: User
+Section: Tweaks
+Depends: mobilesubstrate
